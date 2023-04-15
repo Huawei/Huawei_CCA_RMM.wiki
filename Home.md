@@ -2,17 +2,27 @@
 
 ## Introduction
 
-TODO
+This project brings ARM's Confidential Computing Architecture (CCA) to the QEMU platform.
+The current ARM CCA software stack from Trusted Firmware only supports the FVP platform.
+By using QEMU, it allows experimenting and debugging the whole software and hardware stack.
+We are in the process of contributing this code to QEMU and Trusted Firmware.
+Before the code is merged to the upstream, feature and fixes can be submitted
+to us through pull requests or email to wu.yongzheng@huawei.com
+
+**Disclaimer**: This is not an actual product of Huawei. Use it for research purpose only.
+Do NOT use it for production.
 
 ## How to build
 
 Prepare the compiler:
+```
 export PATH=/path/to/gcc-arm-10.3-2021.07-x86_64-aarch64-none-elf/bin:$PATH
+```
 
 The working directory contains 4 subdirectories:
 * qemu: https://github.com/Huawei/Huawei_CCA_QEMU branch "cca"
-* trusted-firmware-a: https://github.com/Huawei/Huawei_CCA_TFA.git branch "cca-qemu"
-* tf-a-tests https://github.com/Huawei/Huawei_CCA_TFTF.git branch "cca-qemu"
+* trusted-firmware-a: https://github.com/Huawei/Huawei_CCA_TFA branch "cca-qemu"
+* tf-a-tests: https://github.com/Huawei/Huawei_CCA_TFTF branch "cca-qemu"
 * tf-rmm: this repo, branch "qemu"
 
 ```
@@ -183,9 +193,3 @@ add-symbol-file tf-a-tests/build/qemu/debug/tftf/tftf.elf
 break runtime/rmi/rtt.c:1111
 continue
 ```
-
-## How to contribute
-
-We are in the process of contributing this code to QEMU and Trusted Firmware.
-Before the code is merged to the upstream, feature and fixes can be submitted
-to us through github pull requests or email wu.yongzheng@huawei.com
