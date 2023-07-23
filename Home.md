@@ -11,7 +11,7 @@ Do NOT use it for production.
 ## Prepare the environment
 
 The current directory contains three subdirectories:
- * qemu (this repo branch qemu-v6.2)
+ * qemu (https://github.com/Huawei/Huawei_CCA_QEMU.git branch cca-v6.2)
  * tf-a-tests (https://github.com/Huawei/Huawei_CCA_TFTF.git branch qemu-v6.2)
  * trusted-firmware-a (https://github.com/Huawei/Huawei_CCA_TFA.git branch qemu-v6.2)
 
