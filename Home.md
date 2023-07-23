@@ -11,9 +11,9 @@ Do NOT use it for production.
 ## Prepare the environment
 
 The current directory contains three subdirectories:
- * qemu (this repo)
- * tf-a-tests (https://github.com/Huawei/Huawei_CCA_TFTF.git)
- * trusted-firmware-a (https://github.com/Huawei/Huawei_CCA_TFA.git)
+ * qemu (this repo branch qemu-v6.2)
+ * tf-a-tests (https://github.com/Huawei/Huawei_CCA_TFTF.git branch qemu-v6.2)
+ * trusted-firmware-a (https://github.com/Huawei/Huawei_CCA_TFA.git branch qemu-v6.2)
 
 Prepare the compiler:
 export PATH=/path/to/gcc-arm-10.3-2021.07-x86_64-aarch64-none-elf/bin:$PATH
