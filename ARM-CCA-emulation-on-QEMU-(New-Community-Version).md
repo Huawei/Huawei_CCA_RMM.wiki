@@ -1,5 +1,3 @@
-# ARM CCA emulation on QEMU (New Community Version)
-
 Note the old version which was created by Huawei from scratch is at https://github.com/Huawei/Huawei_CCA_RMM/wiki
 
 ## Introduction
